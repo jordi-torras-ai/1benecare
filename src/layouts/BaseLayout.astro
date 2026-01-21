@@ -30,6 +30,11 @@ const { description, title, heroImage } = Astro.props as Props;
 		<!-- View Transitions support -->
 		<ClientRouter />
 
+		<!-- Google Fonts - Fraunces for headings -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&display=swap" rel="stylesheet">
+
 		<!-- SEO Meta Tags -->
 		<Meta title={title} description={description} heroImage={heroImage}>
 			<slot name="schema" slot="schema" />
@@ -69,17 +74,17 @@ const { description, title, heroImage } = Astro.props as Props;
 		// default to the light theme
 		let theme = "light";
 
-		// check localStorage for a saved 'theme' variable. if it's there, the user has visited before, so apply the necessary theme choices
-		if (localStorage.getItem("theme")) {
-			theme = localStorage.getItem("theme");
-		}
-		// if it's not there, check to see if the user has applied dark mode preferences themselves in the browser
-		else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-			theme = "dark";
-		}
-
-		// if there is no preference set, the default of light will be used. apply accordingly
-		theme === "dark" ? enableDarkMode() : disableDarkMode();
+		// // check localStorage for a saved 'theme' variable. if it's there, the user has visited before, so apply the necessary theme choices
+		// if (localStorage.getItem("theme")) {
+		// 	theme = localStorage.getItem("theme");
+		// }
+		// // if it's not there, check to see if the user has applied dark mode preferences themselves in the browser
+		// else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+		// 	theme = "dark";
+		// }
+		//
+		// // if there is no preference set, the default of light will be used. apply accordingly
+		// theme === "dark" ? enableDarkMode() : disableDarkMode();
 	}
 
 	setTheme();

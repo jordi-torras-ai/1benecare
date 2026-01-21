@@ -86,13 +86,13 @@ h6 {
 @media only screen and (min-width: 0em) {
 	:root {
 		// Website colors
-		--primary: #aff425;
-		--primaryLight: #7aa329;
-		--secondary: #001f3f;
-		--secondaryLight: #001f3f;
-		--headerColor: #1a1a1a;
-		--bodyTextColor: #4e4b66;
-		--bodyTextColorWhite: #fafbfc;
+		--primary: #1a2744;           /* Navy - trustworthy, professional */
+		--primaryLight: #2d3f5f;      /* Lighter navy for hover states */
+		--secondary: #3d8b8b;         /* Teal - adds warmth, "care" feeling */
+		--secondaryLight: #5aabab;    /* Lighter teal for accents */
+		--headerColor: #1a2744;       /* Navy for headers */
+		--bodyTextColor: #1a2744;     /* Navy for body text (or #374151 if you want softer) */
+		--bodyTextColorWhite: #f8f6f1; /* Warm cream-white for text on dark backgrounds */
 
 		/* 13px - 16px */
 		--topperFontSize: clamp(0.8125rem, 1.6vw, 1rem);
@@ -157,6 +157,7 @@ h3,
 h4,
 h5,
 h6 {
+	font-family: "Fraunces", serif;
 	color: var(--headerColor);
 }
 

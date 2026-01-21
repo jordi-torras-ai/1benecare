@@ -1,32 +1,29 @@
 // ===== SITE CONSTANTS =====
 export const SITE = {
-	title: "Code Stitch Web Designs",
-	tagline: "Professional Web Design Services",
-	description: "Code Stitch Web Designs offers top-tier web design and development services to meet all your project needs. Start exploring and contact our team for superior quality and reliability.",
-	url: "https://www.yourwebsite.com",
-	author: "Code Stitch Team",
+	title: "1Benecare",
+	tagline: "Something meaningful is on the way",
+	description: "1Benecare - Something meaningful is on the way. We're working behind the scenes to bring you a new resource.",
+	url: "https://1benecare.com",
+	author: "1Benecare",
 	locale: "en",
 };
 
 // ===== BUSINESS INFO =====
 export const BUSINESS = {
 	name: SITE.title,
-	email: "help@codestitch.app",
-	phoneForTel: "555-779-4407",
-	phoneFormatted: "(555) 779-4407",
+	email: "",
+	phoneForTel: "",
+	phoneFormatted: "",
 	logo: "/assets/favicons/favicon.svg",
 	address: {
-		lineOne: "First Address Line",
-		lineTwo: "Second Address Line",
-		city: "Denver",
-		state: "CO",
-		zip: "80206",
-		mapLink: "https://goo.gl/maps/UAQn4vuGDiwv7DV39",
+		lineOne: "",
+		lineTwo: "",
+		city: "",
+		state: "",
+		zip: "",
+		mapLink: "",
 	},
-	socials: {
-		facebook: "https://www.facebook.com/",
-		instagram: "https://www.instagram.com/",
-	},
+	socials: {},
 };
 
 // ===== SEO DEFAULTS =====
