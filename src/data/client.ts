@@ -35,5 +35,5 @@ export const SEO = {
 // ===== OPEN GRAPH DEFAULTS =====
 export const OG = {
 	locale: "en_US",
-	image: "/assets/social.jpg", // Default fallback social image located in public/
+	image: "/assets/social.png", // Default fallback social image located in public/
 };

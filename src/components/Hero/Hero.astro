@@ -51,8 +51,8 @@ const { image } = Astro.props as Props;
 	/* Mobile - 360px */
 	@media only screen and (min-width: 0rem) {
 		#hero-2469 {
-			/* Full viewport height minus footer */
-			min-height: calc(100vh - 70px);
+			/* Fill remaining space after footer using flexbox */
+			flex: 1;
 
 			padding: 2rem 1rem;
 			/* Subtle gradient background */
