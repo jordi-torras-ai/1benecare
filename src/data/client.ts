@@ -14,7 +14,7 @@ export const BUSINESS = {
 	email: "",
 	phoneForTel: "",
 	phoneFormatted: "",
-	logo: "/assets/favicons/favicon.svg",
+	logo: "/assets/favicons/favicon.ico",
 	address: {
 		lineOne: "",
 		lineTwo: "",
