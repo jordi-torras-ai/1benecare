@@ -18,7 +18,7 @@ const currentYear = getCurrentYear();
 	<div class="cs-container">
 		<ul class="cs-ul">
 			<li class="cs-li cs-copyright" style="margin: auto">
-				© 2026 1Benecare. All rights reserved.
+				© 2026 1Benecare. All rights reserved. | Built by <a href="https://redrockwebdesign.com" class="cs-copyright-link" target="_blank" rel="noopener">Red Rock Web Design</a>
 			</li>
 			<!--<li class="cs-li">-->
 			<!--	<a href="" class="cs-link">Home</a>-->
@@ -84,6 +84,15 @@ const currentYear = getCurrentYear();
 				order: 1;
 				/* prevents flexbox from squishing it */
 				flex: none;
+			}
+
+			.cs-copyright-link {
+				color: #8a9299;
+				text-decoration: none;
+
+				&:hover {
+					text-decoration: underline;
+				}
 			}
 
 			.cs-link {
